@@ -18,6 +18,7 @@
 - [tfhub.dev](https://tfhub.dev/) - TensorFlow hub
 - [pptr.dev](https://pptr.dev/) - a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol
 - [awesomestacks.dev](https://awesomestacks.dev/) - an open source tool for discovering tech stacks for building different applications and features
+- [archtools.dev](https://archtools.dev/) - 61 AI tools API platform with REST, MCP protocol, and x402 USDC micropayments
 
 ### Blogs
 
